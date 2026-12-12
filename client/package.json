@@ -1,0 +1,45 @@
+{
+  "name": "Portfolio",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "homepage": "https://danielding1999-prog.github.io/COMP229_Assignment1_Yiming_Ding",
+  "scripts": {
+    "dev": "concurrently \"vite\" \"nodemon ../server.js\"",
+    "build": "vite build",
+    "lint": "oxlint",
+    "preview": "vite preview",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d dist"
+  },
+  "dependencies": {
+    "body-parser": "^2.4.0",
+    "compression": "^1.8.2",
+    "concurrently": "^10.0.6",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.6",
+    "express": "^5.3.0",
+    "express-jwt": "^8.5.1",
+    "helmet": "^8.3.0",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.11.4",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-icons": "^5.5.0",
+    "react-router": "^7.9.5",
+    "react-router-dom": "^7.9.5"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.2",
+    "@types/react-dom": "^19.2.2",
+    "@vitejs/plugin-react": "^5.1.1",
+    "gh-pages": "^6.3.0",
+    "nodemon": "^3.1.11",
+    "oxlint": "^1.29.0",
+    "vite": "^7.2.2"
+  },
+  "main": "../server.js",
+  "repository": "https://github.com/danielding1999-prog/COMP229_Assignment2_Yiming_Ding",
+  "author": "Yiming Ding",
+  "license": "MIT"
+}

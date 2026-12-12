@@ -1,0 +1,34 @@
+{
+  "name": "COMP229_Assignment2_Yiming_Ding",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "dev": "npm --prefix client run dev",
+    "start": "node server.js",
+    "build": "npm --prefix client run build",
+    "lint": "npm --prefix client run lint",
+    "test": "node --test",
+    "cy:open": "cypress open",
+    "cy:run": "cypress run"
+  },
+  "repository": "https://github.com/danielding1999-prog/COMP229_Assignment2_Yiming_Ding.git",
+  "author": "Yiming <danielding1999@gmail.com>",
+  "license": "MIT",
+  "dependencies": {
+    "body-parser": "^2.4.0",
+    "compression": "^1.8.2",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.6",
+    "dotenv": "^16.4.7",
+    "express": "^5.3.0",
+    "express-jwt": "^8.5.1",
+    "helmet": "^8.3.0",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.11.4"
+  },
+  "devDependencies": {
+    "cypress": "^16.5.1",
+    "nodemon": "^3.1.14"
+  }
+}

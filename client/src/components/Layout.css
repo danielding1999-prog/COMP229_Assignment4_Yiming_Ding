@@ -1,0 +1,59 @@
+.portfolio-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    background-color: #f8f9fa;
+    padding: 15px 30px;
+    border-bottom: 2px solid #eaeaea;
+}
+
+.portfolio-header h1 {
+    margin: 0;
+    font-size: 24px;
+    color: #333;
+}
+
+.portfolio-nav {
+    margin-top: 10px;
+    padding: 0 30px;
+}
+
+.portfolio-nav a {
+    text-decoration: none;
+    color: #007bff;
+    margin-right: 10px;
+}
+
+.portfolio-nav a:hover {
+    text-decoration: underline;
+}
+
+.account-links {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-left: auto;
+}
+
+.nav-button {
+    padding: 6px 10px;
+    font: inherit;
+}
+
+@media (max-width: 700px) {
+    .portfolio-header {
+        flex-wrap: wrap;
+        padding: 12px;
+    }
+
+    .portfolio-nav {
+        padding: 0 12px;
+        line-height: 2;
+    }
+
+    .account-links {
+        width: 100%;
+        justify-content: center;
+    }
+}
