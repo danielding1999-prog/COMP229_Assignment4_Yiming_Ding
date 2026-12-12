@@ -46,9 +46,6 @@ const start = async () => {
   console.info('Connected to the database.');
   await seedAdmin();
 
-  app.get('/', (req, res) => {
-    res.json({ message: 'Portfolio API is running.' });
-  });
   await new Promise((resolve, reject) => {
     const server = app.listen(config.port);
     server.once('listening', resolve);
