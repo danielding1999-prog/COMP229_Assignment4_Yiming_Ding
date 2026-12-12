@@ -10,8 +10,5 @@ proxy: {
 },
 build: {
 manifest: true,
-rollupOptions: {
-input: "./src/main.jsx",
-},
 },
 });
